@@ -12,6 +12,6 @@
 * 용어2
  * 용어 2-1
 # 문서링크
-[Test] (https://github.com/GangMS97/Simple-Alarm-Clock-Python)
+[Test](https://github.com/GangMS97/Simple-Alarm-Clock-Python)
 
-[미생성 문서1] (https://github.com/GangMS97/Simple-Alarm-Clock-Python/wiki/미생성)
+[미생성 문서1](https://github.com/GangMS97/Simple-Alarm-Clock-Python/wiki/미생성)
