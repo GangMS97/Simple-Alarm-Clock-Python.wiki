@@ -1,11 +1,10 @@
 -----
 # 프로젝트
 ## 커밋
-### 커밋 시기
-커밋을 언제하는지 적어봅시다.
-### 커밋 메시지 컨벤션
+[커밋](https://github.com/GangMS97/Simple-Alarm-Clock-Python/wiki/커밋)
+
 ## 브랜칭
-브랜칭은 어떻게 할까요
+[브랜칭](https://github.com/GangMS97/Simple-Alarm-Clock-Python/wiki/브랜치)
 # 위키
 ### 용어 목록
 * 용어1
